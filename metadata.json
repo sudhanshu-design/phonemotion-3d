@@ -1,0 +1,6 @@
+{
+  "name": "PhoneMotion 3D",
+  "description": "A real-time 3D phone model that mirrors the actual physical movement of the user's phone using built-in device orientation sensors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
